@@ -51,5 +51,5 @@ Sample data for truth/dare/puzzles/riddles/badwords live in `bot/data/`.
   - `/leaderboard_now` — trigger an immediate leaderboard snapshot.
  
 
-[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/Oxeigns/Game)
+[![Deploy](https://www.herokucdn.com/deploy/button.svg)](https://heroku.com/deploy?template=https://github.com/viscity/Senorita)
 
